@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title></title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="title">
+    <h1>View Finder</h1>
+  </header>
+
+  <aside class="panel" id="panel" aria-live="polite">
+    <button class="close" id="close" aria-label="Close memory">&times;</button>
+    <div class="photo" id="photo"><img id="photoImg" alt=""></div>
+    <p class="meta" id="mMeta"></p>
+    <h2 id="mTitle"></h2>
+    <p class="story" id="mText"></p>
+  </aside>
+
+  <p class="hint">Drag to turn the globe, scroll to zoom. Hover to develop a photo, click a pin or any land to open a memory.</p>
+  <div class="loader" id="loader"><p>Developing your photos&hellip;</p></div>
+  <canvas id="hand"></canvas>
+
+  <script type="importmap">
+    { "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.161/build/three.module.js",
+        "jsm/": "https://cdn.jsdelivr.net/npm/three@0.161/examples/jsm/"
+    } }
+  </script>
+  <script type="module" src="script.js"></script>
+</body>
+</html>
